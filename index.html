@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Constat amiable européen</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#1d4ed8">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1>Constat amiable</h1>
+    <button type="button" id="reset" class="link">Nouveau constat</button>
+  </div>
+  <nav id="steps" aria-label="Étapes"></nav>
+</header>
+
+<main id="app"></main>
+
+<footer class="bottom">
+  <button type="button" id="prev" class="btn ghost">Précédent</button>
+  <span id="saved" role="status"></span>
+  <button type="button" id="next" class="btn">Suivant</button>
+</footer>
+
+<div id="sheet" aria-hidden="true"></div>
+
+<script src="app.js"></script>
+<script src="photos3d.js"></script>
+<script src="i18n.js"></script>
+<script src="scene3d.js"></script>
+<script src="extras.js"></script>
+<script src="dossier.js"></script>
+<script src="complements.js"></script>
+<script>initExtras(); render(); showLock();</script>
+</body>
+</html>
